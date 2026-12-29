@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "meu-template",
-    "slug": "meu-template",
+    "name": "bg-template",
+    "slug": "bg-template",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +20,7 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": ["expo-image", "expo-web-browser"]
   }
 }
